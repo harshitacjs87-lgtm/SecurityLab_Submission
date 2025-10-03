@@ -1,0 +1,4 @@
+1. Learned the fetching API's in Node.js and Express.
+2. Learned the deploying the backend web development.
+3. Learned the how to pull the repositoryes.
+4. Learned use of git and github platforms.
